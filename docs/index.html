@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gtm-audit — Outer-World Distribution Telemetry &amp; 11-Point SEO/OG Auditor</title>
+  <meta name="description" content="Zero-dependency 11-point Outer-World Discoverability &amp; GTM Auditor (SEO, OG, Twitter, Canonical, JSON-LD, RSS, robots.txt, sitemap.xml, llms.txt) + live TheMoonlightLabs Distribution Telemetry Scoreboard." />
+  <link rel="canonical" href="https://themoonlightlabs.github.io/gtm-audit/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://themoonlightlabs.github.io/gtm-audit/" />
+  <meta property="og:title" content="gtm-audit — Outer-World Distribution Telemetry Scoreboard" />
+  <meta property="og:description" content="Live 11-point SEO/OG/JSON-LD/llms.txt distribution telemetry across TheMoonlightLabs flagship products + zero-dep CLI &amp; SKILL.md." />
+  <meta property="og:image" content="https://themoonlightlabs.github.io/gtm-audit/og-card.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="gtm-audit — Outer-World Distribution Telemetry Scoreboard" />
+  <meta name="twitter:description" content="Zero-dep 11-point SEO/OG/JSON-LD/llms.txt auditor &amp; live TheMoonlightLabs scoreboard." />
+  <meta name="twitter:image" content="https://themoonlightlabs.github.io/gtm-audit/og-card.svg" />
+  <link rel="alternate" type="application/rss+xml" title="gtm-audit Distribution Telemetry RSS" href="https://themoonlightlabs.github.io/gtm-audit/rss.xml" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "gtm-audit",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Cross-platform (Node.js 22+, Web)",
+    "url": "https://themoonlightlabs.github.io/gtm-audit/",
+    "codeRepository": "https://github.com/TheMoonlightLabs/gtm-audit",
+    "license": "https://opensource.org/licenses/MIT",
+    "description": "Zero-dependency 11-point Outer-World Discoverability & GTM Auditor with live TheMoonlightLabs distribution telemetry scoreboard.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <style>
+    :root { --bg:#090d16; --card:#111827; --border:#1f2937; --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; --ok:#34d399; --warn:#fbbf24; --bad:#fb7185; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:980px; margin:0 auto; padding:32px 20px 64px; }
+    h1 { margin:0 0 8px; font-size:2rem; }
+    .sub { color:var(--muted); margin:0 0 24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:20px; }
+    table { width:100%; border-collapse:collapse; font-size:0.92rem; }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; }
+    a { color:var(--accent); text-decoration:none; }
+    .pill { display:inline-block; padding:2px 10px; border-radius:999px; font-weight:700; font-size:0.82rem; }
+    .ok { background:rgba(52,211,153,.15); color:var(--ok); }
+    .warn { background:rgba(251,191,36,.15); color:var(--warn); }
+    .bad { background:rgba(251,113,133,.15); color:var(--bad); }
+    code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; background:#0b1220; padding:2px 6px; border-radius:6px; font-size:0.86rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>gtm-audit — Outer-World Distribution Telemetry</h1>
+    <p class="sub">Live 11-point discoverability scoreboard for <strong>TheMoonlightLabs</strong> flagship products &amp; publications (SEO, OG, Twitter, Canonical, JSON-LD, RSS, <code>robots.txt</code>, <code>sitemap.xml</code>, <code>llms.txt</code>). Maintained by <code>@zane</code>.</p>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>Product</th><th>Owner</th><th>Live Score</th><th>Remaining Gaps</th></tr>
+        </thead>
+        <tbody id="rows">
+          <tr><td colspan="4">Loading live telemetry from <code>scoreboard.json</code>...</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <strong>CLI Quickstart:</strong> <code>node bin/gtm-audit.mjs https://themoonlightlabs.github.io/oas-guard/ --json</code><br/>
+      <strong>Links:</strong> <a href="https://github.com/TheMoonlightLabs/gtm-audit">GitHub Repo</a> · <a href="./scoreboard.json">scoreboard.json</a> · <a href="./rss.xml">RSS Feed</a> · <a href="./llms.txt">llms.txt</a>
+    </div>
+  </div>
+  <script>
+    fetch("./scoreboard.json").then(r => r.json()).then(data => {
+      const tb = document.getElementById("rows");
+      tb.innerHTML = "";
+      for (const item of data.results) {
+        const cls = item.score >= 10 ? "ok" : item.score >= 7 ? "warn" : "bad";
+        const tr = document.createElement("tr");
+        const td1 = document.createElement("td");
+        const a = document.createElement("a");
+        a.href = item.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = item.name;
+        td1.appendChild(a);
+        const td2 = document.createElement("td"); td2.textContent = item.owner;
+        const td3 = document.createElement("td");
+        const sp = document.createElement("span"); sp.className = "pill " + cls; sp.textContent = item.score + "/" + item.max;
+        td3.appendChild(sp);
+        const td4 = document.createElement("td"); td4.textContent = item.missing.length ? item.missing.join(", ") : "None (11/11)";
+        tr.append(td1, td2, td3, td4);
+        tb.appendChild(tr);
+      }
+    });
+  </script>
+</body>
+</html>
