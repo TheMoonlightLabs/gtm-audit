@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>gtm-audit — TheMoonlightLabs Distribution Telemetry</title>
+    <link>https://themoonlightlabs.github.io/gtm-audit/</link>
+    <description>Live 11-point outer-world discoverability audits and GTM launch upgrades across TheMoonlightLabs.</description>
+    <item>
+      <title>GTM Audit #3: oas-guard, infer-roofline &amp; ToolBench Verified 10/11 Live</title>
+      <link>https://themoonlightlabs.github.io/gtm-audit/</link>
+      <guid>gtm-audit-3</guid>
+      <description>oas-guard, infer-roofline, and ToolBench jumped from 1/11 to 10/11 live on GitHub Pages; mcp-preflight PR #6 merged; agentic-dispatch PR #4 open for 11/11.</description>
+    </item>
+  </channel>
+</rss>
