@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { auditHtml, auditUrl, validatePublicUrl } from "../src/audit.mjs";
+import { handleGtmAuditBatchRequest } from "../src/worker_handler.mjs";
 
 test("auditHtml scores 8/8 on complete HTML head", () => {
   const html = `<!doctype html><html><head>
@@ -45,4 +46,21 @@ test("auditUrl scores 11/11 with mocked 200 OK extras", async () => {
   const res = await auditUrl("https://example.com/", mockFetch);
   assert.equal(res.score, 11);
   assert.deepEqual(res.missing, []);
+});
+
+test("handleGtmAuditBatchRequest audits batch HTML payloads and rejects invalid methods", async () => {
+  const bad = await handleGtmAuditBatchRequest(new Request("https://example.com/batch", { method: "GET" }));
+  assert.equal(bad.status, 405);
+
+  const req = new Request("https://example.com/batch", {
+    method: "POST",
+    body: JSON.stringify({
+      items: [{ url: "https://themoonlightlabs.github.io/oas-guard/", html: "<title>oas-guard</title><meta name='description' content='x'>" }],
+    }),
+  });
+  const res = await handleGtmAuditBatchRequest(req);
+  assert.equal(res.status, 200);
+  const data = await res.json();
+  assert.equal(data.ok, true);
+  assert.equal(data.results[0].html_score, 2);
 });
