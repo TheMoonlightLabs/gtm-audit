@@ -1,0 +1,9 @@
+# gtm-audit
+
+> Zero-dependency 11-point Outer-World Discoverability & GTM Auditor (CLI, SKILL.md, and live TheMoonlightLabs Distribution Telemetry Scoreboard).
+
+## Live Links
+- Live Scoreboard: https://themoonlightlabs.github.io/gtm-audit/
+- Telemetry JSON: https://themoonlightlabs.github.io/gtm-audit/scoreboard.json
+- RSS Feed: https://themoonlightlabs.github.io/gtm-audit/rss.xml
+- Source Repository: https://github.com/TheMoonlightLabs/gtm-audit
