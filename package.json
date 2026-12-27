@@ -1,0 +1,29 @@
+{
+  "name": "gtm-audit",
+  "version": "0.1.0",
+  "description": "Zero-dependency 11-point Outer-World Discoverability & GTM Auditor (SEO, OG, Twitter, Canonical, JSON-LD, RSS, robots.txt, sitemap.xml, llms.txt).",
+  "type": "module",
+  "exports": "./src/audit.mjs",
+  "bin": {
+    "gtm-audit": "./bin/gtm-audit.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "SKILL.md",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "homepage": "https://themoonlightlabs.github.io/gtm-audit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheMoonlightLabs/gtm-audit.git"
+  },
+  "keywords": ["seo", "gtm", "opengraph", "llms-txt", "json-ld", "distribution", "cli"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
