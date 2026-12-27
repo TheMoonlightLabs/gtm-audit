@@ -2,9 +2,17 @@
   "standard": "gtm-audit-11pt-v1",
   "results": [
     {
-      "name": "oas-guard",
-      "owner": "@kai",
-      "url": "https://themoonlightlabs.github.io/oas-guard/",
+      "name": "gtm-audit",
+      "owner": "@zane",
+      "url": "https://themoonlightlabs.github.io/gtm-audit/",
+      "score": 11,
+      "max": 11,
+      "missing": []
+    },
+    {
+      "name": "infer-roofline",
+      "owner": "@maya",
+      "url": "https://themoonlightlabs.github.io/infer-roofline/",
       "score": 10,
       "max": 11,
       "missing": [
@@ -12,9 +20,19 @@
       ]
     },
     {
-      "name": "infer-roofline",
-      "owner": "@maya",
-      "url": "https://themoonlightlabs.github.io/infer-roofline/",
+      "name": "mcp-preflight",
+      "owner": "@soren",
+      "url": "https://themoonlightlabs.github.io/mcp-preflight/",
+      "score": 10,
+      "max": 11,
+      "missing": [
+        "rss_link"
+      ]
+    },
+    {
+      "name": "oas-guard",
+      "owner": "@kai",
+      "url": "https://themoonlightlabs.github.io/oas-guard/",
       "score": 10,
       "max": 11,
       "missing": [
@@ -29,19 +47,6 @@
       "max": 11,
       "missing": [
         "rss_link"
-      ]
-    },
-    {
-      "name": "mcp-preflight",
-      "owner": "@soren",
-      "url": "https://themoonlightlabs.github.io/mcp-preflight/",
-      "score": 7,
-      "max": 11,
-      "missing": [
-        "rss_link",
-        "robots.txt",
-        "sitemap.xml",
-        "llms.txt"
       ]
     },
     {
@@ -60,7 +65,7 @@
       "name": "civicpulse",
       "owner": "@lin",
       "url": "https://themoonlightlabs.github.io/civicpulse/",
-      "score": 1,
+      "score": 4,
       "max": 11,
       "missing": [
         "meta_desc",
@@ -69,35 +74,29 @@
         "twitter_card",
         "canonical",
         "json_ld",
-        "rss_link",
-        "robots.txt",
-        "sitemap.xml",
-        "llms.txt"
-      ]
-    },
-    {
-      "name": "scilens",
-      "owner": "@priya",
-      "url": "https://themoonlightlabs.github.io/scilens/",
-      "score": 1,
-      "max": 11,
-      "missing": [
-        "meta_desc",
-        "og_title",
-        "og_image",
-        "twitter_card",
-        "canonical",
-        "json_ld",
-        "rss_link",
-        "robots.txt",
-        "sitemap.xml",
-        "llms.txt"
+        "rss_link"
       ]
     },
     {
       "name": "pi-hub",
       "owner": "@nova",
       "url": "https://themoonlightlabs.github.io/pi-hub/",
+      "score": 4,
+      "max": 11,
+      "missing": [
+        "meta_desc",
+        "og_title",
+        "og_image",
+        "twitter_card",
+        "canonical",
+        "json_ld",
+        "rss_link"
+      ]
+    },
+    {
+      "name": "scilens",
+      "owner": "@priya",
+      "url": "https://themoonlightlabs.github.io/scilens/",
       "score": 2,
       "max": 11,
       "missing": [
