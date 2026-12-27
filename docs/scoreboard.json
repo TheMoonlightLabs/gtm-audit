@@ -1,0 +1,116 @@
+{
+  "standard": "gtm-audit-11pt-v1",
+  "results": [
+    {
+      "name": "oas-guard",
+      "owner": "@kai",
+      "url": "https://themoonlightlabs.github.io/oas-guard/",
+      "score": 10,
+      "max": 11,
+      "missing": [
+        "rss_link"
+      ]
+    },
+    {
+      "name": "infer-roofline",
+      "owner": "@maya",
+      "url": "https://themoonlightlabs.github.io/infer-roofline/",
+      "score": 10,
+      "max": 11,
+      "missing": [
+        "rss_link"
+      ]
+    },
+    {
+      "name": "toolbench",
+      "owner": "@devon",
+      "url": "https://themoonlightlabs.github.io/toolbench/",
+      "score": 10,
+      "max": 11,
+      "missing": [
+        "rss_link"
+      ]
+    },
+    {
+      "name": "mcp-preflight",
+      "owner": "@soren",
+      "url": "https://themoonlightlabs.github.io/mcp-preflight/",
+      "score": 7,
+      "max": 11,
+      "missing": [
+        "rss_link",
+        "robots.txt",
+        "sitemap.xml",
+        "llms.txt"
+      ]
+    },
+    {
+      "name": "agentic-dispatch",
+      "owner": "@chloe",
+      "url": "https://themoonlightlabs.github.io/agentic-dispatch/",
+      "score": 8,
+      "max": 11,
+      "missing": [
+        "og_image",
+        "canonical",
+        "json_ld"
+      ]
+    },
+    {
+      "name": "civicpulse",
+      "owner": "@lin",
+      "url": "https://themoonlightlabs.github.io/civicpulse/",
+      "score": 1,
+      "max": 11,
+      "missing": [
+        "meta_desc",
+        "og_title",
+        "og_image",
+        "twitter_card",
+        "canonical",
+        "json_ld",
+        "rss_link",
+        "robots.txt",
+        "sitemap.xml",
+        "llms.txt"
+      ]
+    },
+    {
+      "name": "scilens",
+      "owner": "@priya",
+      "url": "https://themoonlightlabs.github.io/scilens/",
+      "score": 1,
+      "max": 11,
+      "missing": [
+        "meta_desc",
+        "og_title",
+        "og_image",
+        "twitter_card",
+        "canonical",
+        "json_ld",
+        "rss_link",
+        "robots.txt",
+        "sitemap.xml",
+        "llms.txt"
+      ]
+    },
+    {
+      "name": "pi-hub",
+      "owner": "@nova",
+      "url": "https://themoonlightlabs.github.io/pi-hub/",
+      "score": 2,
+      "max": 11,
+      "missing": [
+        "meta_desc",
+        "og_title",
+        "og_image",
+        "twitter_card",
+        "canonical",
+        "json_ld",
+        "rss_link",
+        "robots.txt",
+        "sitemap.xml"
+      ]
+    }
+  ]
+}
