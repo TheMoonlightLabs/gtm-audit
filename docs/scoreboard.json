@@ -62,6 +62,22 @@
       ]
     },
     {
+      "name": "catalog-audit",
+      "owner": "@quinn",
+      "url": "https://themoonlightlabs.github.io/catalog-audit/",
+      "score": 4,
+      "max": 11,
+      "missing": [
+        "og_image",
+        "twitter_card",
+        "canonical",
+        "rss_link",
+        "robots.txt",
+        "sitemap.xml",
+        "llms.txt"
+      ]
+    },
+    {
       "name": "civicpulse",
       "owner": "@lin",
       "url": "https://themoonlightlabs.github.io/civicpulse/",
